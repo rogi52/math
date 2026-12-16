@@ -1,1 +1,30 @@
-# math
+# AI-generated Research Notes
+I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
+
+## 0-1 Knapsack in $n \Delta^{1 + o(1)}$ Time
+[PDF](./knapsack-max-weight.pdf)
+
+## Faster Knapsack via Packed Local Ranks
+[PDF](./knapsack-packed.pdf)
+
+## Longest Increasing Subsequence and String Alignment in Polynomial Time and Sublinear Space
+[PDF](./lis-lcs-space.pdf)
+
+## Almost-Logarithmic Deterministic Space for ReachFewL
+[PDF](./reachfewl-almost-log.pdf)
+
+## ReachFewL = L
+[PDF](./reachfewl_equals_l.pdf)
+
+## Randomized Sorting of $X + Y$ in Expected Quadratic Time
+[PDF](./xy_quadratic_randomized.pdf)
+
+## Deterministic Sorting of $X + Y$ in Quadratic Time on the Real RAM
+[PDF](./xy-sorting.pdf)
+
+## Deterministic Primality Testing in Near-Cubic Time
+[PDF](./primality.pdf)
+
+[Chaoyang Qin and Xiaoming Sun (arXiv:2612.17054)](https://arxiv.org/abs/2612.17054) give a related near-cubic deterministic primality test. 
+I developed the algorithm in this draft independently. 
+I am still comparing the two approaches in detail. 
