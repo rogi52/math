@@ -1,6 +1,11 @@
 # AI-generated Research Notes
 I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
 
+## Average-Case Lower Bounds for Near-Linear-Width Branching Programs in NEXP
+[PDF](./average-case-bp.pdf) · [Lean 4 formalization](https://github.com/rogi52/average-case-bp)
+
+Theorem 1.1 is formally verified in Lean 4.
+
 ## 0-1 Knapsack in $n \Delta^{1 + o(1)}$ Time
 [PDF](./knapsack-max-weight.pdf)
 
