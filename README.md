@@ -1,6 +1,9 @@
 # AI-generated Research Notes
 I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
 
+## An $O(\log^{5/3} n)$-Space Algorithm for Directed Reachability in Minor-Free Graphs
+[PDF](./directed-reachability.pdf)
+
 ## Average-Case Lower Bounds for Near-Linear-Width Branching Programs in NEXP
 [PDF](./average-case-bp.pdf) · [Lean 4 formalization](https://github.com/rogi52/average-case-bp)
 
