@@ -2,7 +2,7 @@
 I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
 
 ## Exact Hypervolume in Four Dimensions in Optimal Deterministic Time
-[PDF](./hv4.pdf)
+[PDF](./hv4.pdf) · [C++20 implementation and benchmarks](https://github.com/rogi52/hv-4d-nlogn)
 
 ## Sorting $X + Y$ in Expected Quadratic Time Using Only Pair-Sum Comparisons
 [PDF](./xy-pair-sum-sorting.pdf)
