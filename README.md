@@ -1,6 +1,9 @@
 # AI-generated Research Notes
 I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
 
+## Exact Hypervolume in Four Dimensions in Optimal Deterministic Time
+[PDF](./hv4.pdf)
+
 ## Sorting $X + Y$ in Expected Quadratic Time Using Only Pair-Sum Comparisons
 [PDF](./xy-pair-sum-sorting.pdf)
 
