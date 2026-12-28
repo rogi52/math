@@ -1,6 +1,9 @@
 # AI-generated Research Notes
 I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
 
+## Sorting $X + Y$ in Expected Quadratic Time Using Only Pair-Sum Comparisons
+[PDF](./xy-pair-sum-sorting.pdf)
+
 ## An $O(\log^{5/3} n)$-Space Algorithm for Directed Reachability in Minor-Free Graphs
 [PDF](./directed-reachability.pdf)
 
@@ -26,6 +29,8 @@ Theorem 1.1 is formally verified in Lean 4.
 
 ## Randomized Sorting of $X + Y$ in Expected Quadratic Time
 [PDF](./xy_quadratic_randomized.pdf)
+
+See also the [later draft using only pair-sum comparisons](./xy-pair-sum-sorting.pdf).
 
 ## Deterministic Sorting of $X + Y$ in Quadratic Time on the Real RAM
 [PDF](./xy-sorting.pdf)
