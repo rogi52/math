@@ -1,6 +1,9 @@
 # AI-generated Research Notes
 I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
 
+## Near-Logarithmic Space for Directed Reachability in Minor-Free Graphs
+[PDF](./directed-reachability-nearlog.pdf)
+
 ## Exact Hypervolume in Four Dimensions in Optimal Deterministic Time
 [PDF](./hv4.pdf) · [C++20 implementation and benchmarks](https://github.com/rogi52/hv-4d-nlogn)
 
@@ -9,6 +12,8 @@ I am sharing these drafts as I work through the proofs and look for ways to simp
 
 ## An $O(\log^{5/3} n)$-Space Algorithm for Directed Reachability in Minor-Free Graphs
 [PDF](./directed-reachability.pdf)
+
+See also the [later draft with a near-logarithmic space bound](./directed-reachability-nearlog.pdf).
 
 ## Average-Case Lower Bounds for Near-Linear-Width Branching Programs in NEXP
 [PDF](./average-case-bp.pdf) · [Lean 4 formalization](https://github.com/rogi52/average-case-bp)
