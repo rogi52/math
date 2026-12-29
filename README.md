@@ -2,7 +2,9 @@
 I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
 
 ## Near-Logarithmic Space for Directed Reachability in Minor-Free Graphs
-[PDF](./directed-reachability-nearlog.pdf)
+[PDF](./directed-reachability-nearlog.pdf) · [Lean 4 formalization](https://github.com/rogi52/directed-reachability-nearlog)
+
+Theorem 1.1 is formally verified in Lean 4.
 
 ## Exact Hypervolume in Four Dimensions in Optimal Deterministic Time
 [PDF](./hv4.pdf) · [C++20 implementation and benchmarks](https://github.com/rogi52/hv-4d-nlogn)
