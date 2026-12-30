@@ -2,9 +2,11 @@
 I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
 
 ## NP-Hardness of the Minimum Circuit Size Problem from Two Circuit Lower Bounds
-[PDF](./mcsp-two-lower-bounds.pdf) · [LaTeX source and checks](./mcsp-two-lower-bounds-source.zip)
+[PDF](./mcsp-two-lower-bounds.pdf) · [LaTeX source and checks](./mcsp-two-lower-bounds-source.zip) · [Lean 4 formalization](https://github.com/rogi52/mcsp-two-lower-bounds)
 
 Working draft (written by ChatGPT). Under two almost-everywhere circuit lower bounds, Theorem 1.1 gives a uniform deterministic quasipolynomial-time reduction from SAT to ordinary MCSP on complete truth tables. The reduction takes the AND of nonadaptive queries.
+
+ChatGPT formalized Theorem 1.1 in Lean 4. The two circuit lower bounds remain hypotheses.
 
 The result removes the separate NIWI assumption for the circuit-size conclusion of [Hirahara and Ilango, Theorem V.7](https://www.rahulilango.com/papers/MCSP-Proceedings-2025.pdf#page=12). The joint promise involving time-bounded Kolmogorov complexity remains outside the claim.
 
