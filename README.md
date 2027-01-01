@@ -1,6 +1,13 @@
 # AI-generated Research Notes
 I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
 
+## Deterministic Sorting of $X + Y$ in $O(n^2\log\log n)$ Time Using Only Pair-Sum Comparisons
+[PDF](./xy-deterministic-pair-sums.pdf) · [LaTeX source](./xy-deterministic-pair-sums-source.zip)
+
+Working draft (written by ChatGPT). The algorithm compares only original pair sums and uses $O(n^2)$ words of logarithmic size. In $O(n^2)$ worst-case time it builds two partitions of the indexed sums, one into polylogarithmically many sorted lists and one into globally ordered groups of polylogarithmic size (Theorem 1.1). Sorting each group gives a deterministic $O(n^2\log\log n)$ worst-case bound for the full order (Corollary 1.2).
+
+See also [Mingxuan Yin's deterministic quadratic-time algorithm with gap comparisons](https://hexagonmath.org/2612.13595v2) and the [earlier randomized draft using only pair-sum comparisons](./xy-pair-sum-sorting.pdf).
+
 ## Directed Reachability in Minor-Free Graphs Is in Deterministic Logspace
 [PDF](./minor-free-reachability.pdf) · [LaTeX source](./minor-free-reachability-source.zip) · [Lean 4 proof of the planar case (Theorem 1.2)](https://github.com/rogi52/directed-planar-reachability)
 
