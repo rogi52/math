@@ -2,11 +2,11 @@
 I am sharing these drafts as I work through the proofs and look for ways to simplify them. 
 
 ## Directed Reachability in Minor-Free Graphs Is in Deterministic Logspace
-[PDF](./minor-free-reachability.pdf) · [LaTeX source](./minor-free-reachability-source.zip)
+[PDF](./minor-free-reachability.pdf) · [LaTeX source](./minor-free-reachability-source.zip) · [Lean 4 proof of the planar case (Theorem 1.2)](https://github.com/rogi52/directed-planar-reachability)
 
 Working draft (written by ChatGPT). For each fixed graph $H$, the paper proposes a deterministic $O_H(\log(n+2))$-space algorithm for directed reachability when the underlying graph excludes $H$ as a minor. The input gives the digraph and the two terminals. No embedding or decomposition is supplied.
 
-Part I gives the planar argument (Theorem 1.2). Part II uses it to prove the fixed-minor statement (Theorem 1.1). The draft concerns decision on promised inputs and is under review.
+After the draft appeared, ChatGPT formalized the planar case (Theorem 1.2) in Lean 4. The [standalone planar paper](https://github.com/rogi52/directed-planar-reachability/blob/main/directed-planar-reachability.pdf) numbers this result Theorem 1.1. The fixed-minor theorem in Part II of the combined draft remains under review.
 
 ## NP-Hardness of the Minimum Circuit Size Problem from Two Circuit Lower Bounds
 [PDF](./mcsp-two-lower-bounds.pdf) · [LaTeX source and checks](./mcsp-two-lower-bounds-source.zip) · [Lean 4 formalization](https://github.com/rogi52/mcsp-two-lower-bounds)
