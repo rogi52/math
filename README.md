@@ -9,11 +9,13 @@ Working draft (written by ChatGPT). The algorithm compares only original pair su
 See also [Mingxuan Yin's deterministic quadratic-time algorithm with gap comparisons](https://hexagonmath.org/2612.13595v2) and the [earlier randomized draft using only pair-sum comparisons](./xy-pair-sum-sorting.pdf).
 
 ## Directed Reachability in Minor-Free Graphs Is in Deterministic Logspace
-[PDF](./minor-free-reachability.pdf) · [LaTeX source](./minor-free-reachability-source.zip) · [Lean 4 proof of the planar case (Theorem 1.2)](https://github.com/rogi52/directed-planar-reachability)
+[PDF](./minor-free-reachability.pdf) · [LaTeX source](./minor-free-reachability-source.zip) · [Supplement to §17.4](https://github.com/rogi52/directed-minor-free-reachability/blob/main/supplement/README.md) · [Lean 4 proof of Theorem 1.1](https://github.com/rogi52/directed-minor-free-reachability) · [Lean 4 proof of Theorem 1.2](https://github.com/rogi52/directed-planar-reachability)
 
-Working draft (written by ChatGPT). For each fixed graph $H$, the paper proposes a deterministic $O_H(\log(n+2))$-space algorithm for directed reachability when the underlying graph excludes $H$ as a minor. The input gives the digraph and the two terminals. No embedding or decomposition is supplied.
+Working draft (written by ChatGPT). For every fixed finite simple graph $H$, one deterministic machine decides directed reachability in $O_H(\log(n+2))$ work bits on graphs whose underlying simple graph excludes $H$ as a minor. The input contains only the directed graph and the two terminals. No embedding or decomposition is supplied.
 
-After the draft appeared, ChatGPT formalized the planar case (Theorem 1.2) in Lean 4. The [standalone planar paper](https://github.com/rogi52/directed-planar-reachability/blob/main/directed-planar-reachability.pdf) numbers this result Theorem 1.1. The fixed-minor theorem in Part II of the combined draft remains under review.
+ChatGPT formalized the fixed-minor result (Theorem 1.1) and the planar result (Theorem 1.2) in Lean 4. The [standalone planar paper](https://github.com/rogi52/directed-planar-reachability/blob/main/directed-planar-reachability.pdf) numbers the planar result Theorem 1.1.
+
+The supplement clarifies how the root is handled in §17.4 and explains where the formal proof uses different arguments.
 
 ## NP-Hardness of the Minimum Circuit Size Problem from Two Circuit Lower Bounds
 [PDF](./mcsp-two-lower-bounds.pdf) · [LaTeX source and checks](./mcsp-two-lower-bounds-source.zip) · [Lean 4 formalization](https://github.com/rogi52/mcsp-two-lower-bounds)
