@@ -51,7 +51,9 @@ Theorem 1.1 is formally verified in Lean 4.
 [PDF](./reachfewl-almost-log.pdf)
 
 ## ReachFewL = L
-[PDF](./reachfewl_equals_l.pdf)
+[PDF](./reachfewl_equals_l.pdf) · [Lean 4 formalization](https://github.com/rogi52/reachfewl-equals-l)
+
+ChatGPT formalized Theorem 1.1 in Lean 4. The proof [makes the choice of constants in §9.4 explicit](https://github.com/rogi52/reachfewl-equals-l/blob/main/docs/NUMERICS.md#constant-choice-at-the-forecast-boundary) for $j=0$.
 
 ## Randomized Sorting of $X + Y$ in Expected Quadratic Time
 [PDF](./xy_quadratic_randomized.pdf)
